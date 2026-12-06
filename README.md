@@ -1,27 +1,128 @@
-# EssentialsPractice
+# Angular Investment Calculator
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.0.0-next.2.
+A web application built with Angular and TypeScript that calculates
+and visualizes investment growth over time based on user-defined
+financial parameters.
 
-## Development server
+## Overview
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+The application allows users to estimate the future value of an
+investment by considering an initial investment, annual contributions,
+expected annual return, and investment duration.
 
-## Code scaffolding
+Results are displayed in a year-by-year table, providing a clear
+breakdown of investment growth and accumulated interest.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Application Preview
+
+![Investment Calculator](docs/preview.png)
+
+## Features
+
+- Interactive investment calculator.
+- Custom initial and annual investment amounts.
+- Configurable expected annual return.
+- Custom investment duration.
+- Year-by-year financial projections.
+- Annual and accumulated interest calculations.
+- Invested capital tracking.
+- Currency formatting.
+- Dark-themed user interface.
+
+## Technologies
+
+- Angular
+- TypeScript
+- HTML5
+- CSS3
+- Angular Signals
+- Angular CLI
+- Git and GitHub
+
+## Technical Highlights
+
+- Standalone Angular components.
+- Reactive state management using computed signals.
+- Dependency injection using Angular's inject() function.
+- Separation of business logic through services.
+- Type-safe data models.
+- Currency formatting using Angular's CurrencyPipe.
+- Component-based application architecture.
+
+## Project Structure
+
+```text
+src/
+├── app/
+│   ├── header/
+│   ├── investment-results/
+│   ├── user-input/
+│   ├── app.component.ts
+│   ├── app.component.html
+│   ├── investment-input.model.ts
+│   └── investment.service.ts
+├── index.html
+├── main.ts
+└── styles.css
+```
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Junix1717/angular-investment-calculator.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd angular-investment-calculator
+```
+
+Install dependencies:
+
+```bash
+npm ci
+```
+
+Start the development server:
+
+```bash
+npm start
+```
+
+Open http://localhost:4200 in your browser.
 
 ## Build
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Generate a production build:
 
-## Running unit tests
+```bash
+npm run build
+```
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+The build output will be available in the `dist/` directory.
 
-## Running end-to-end tests
+## Learning Objectives
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+This project was developed as a hands-on learning exercise to
+strengthen practical knowledge of Angular, component-based
+architecture, reactive programming, and front-end development.
 
-## Further help
+## Author
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Developed by [Junix1717](https://github.com/Junix1717).
+
+## Disclaimer
+
+This application is intended for educational purposes.
+Investment projections are hypothetical and do not guarantee
+future financial returns.
